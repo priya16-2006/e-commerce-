@@ -1,0 +1,320 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  padding: 12px 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+  font-family: 'Agbalumo', cursive;
+  font-weight: 100;
+  font-size: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.search-box {
+  display: flex;
+  background: #f1f1f1;
+  border-radius: 30px;
+  padding: 4px 8px;
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  padding: 8px;
+  width: 300px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  background-color: #f5f5f5b5; /* GREY ONLY HERE */
+  padding-bottom: 60px;
+}
+
+.main {
+  display: flex;
+}
+
+.main img {
+  width: 800px;
+  margin: 50px 150px 0 0;
+}
+
+.content {
+  padding: 60px;
+  margin-top: 70px;
+  margin-left: 80px;
+  width: 60%;
+}
+
+.heading {
+  font-size: 70px;
+  line-height: 100px;
+}
+
+.follow {
+  margin-top: 20px;
+  line-height: 35px;
+}
+
+/* HERO BUTTON */
+.btn {
+  display: block;
+  background-color: #000;
+  color: #fff;
+  border: 2px solid transparent;
+  padding: 12px 28px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: border 0.3s ease;
+  margin-left: 138px;
+  margin-top: 30px;
+}
+
+.btn:hover {
+  border-color: #ed6211;
+}
+
+/* ================= SECTION TITLE ================= */
+.section-title {
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  margin: 80px 0 40px;
+}
+
+/* ================= PRODUCTS ================= */
+.product-grid {
+  padding: 100px 70px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 45px;
+  background: #ffffff;
+}
+
+/* ================= SECTION TITLE ================= */
+.section-title {
+  text-align: center;
+  font-size: 18px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: #222;
+  margin: 80px 0 40px;
+}
+
+/* ================= PRODUCT GRID ================= */
+.product-grid {
+  width: 100%;
+  padding: 100px 70px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 45px;
+  background-color: #ffffff;
+}
+
+/* ================= CARD ================= */
+.card {
+  position: relative;
+  text-align: center;
+  cursor: pointer;
+}
+
+/* ================= PRODUCT IMAGE ================= */
+.card-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-image {
+  transform: scale(1.03);
+}
+
+/* ================= RATING BADGE ================= */
+.rating-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(6px);
+  color: #333;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 30px;
+  z-index: 5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ================= PRODUCT INFO ================= */
+.card-info {
+  margin-top: 14px;
+}
+
+.product-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+}
+
+.product-price {
+  font-size: 14px;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* =========================
+   TABLET (≤ 1024px)
+========================= */
+@media (max-width: 1024px) {
+
+  /* NAVBAR */
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .search-box input {
+    width: 200px;
+  }
+
+  /* HERO */
+  .main {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .main img {
+    width: 500px;
+    margin: 30px 0 0;
+  }
+
+  .content {
+    width: 90%;
+    margin: 40px 0 0;
+    padding: 40px;
+  }
+
+  .heading {
+    font-size: 52px;
+    line-height: 70px;
+  }
+
+  .btn {
+    margin: 30px auto 0;
+  }
+
+  /* PRODUCTS */
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 80px 40px;
+  }
+}
+
+
+/* =========================
+   MOBILE (≤ 768px)
+========================= */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .nav-links {
+    display: none; /* hide big menu */
+  }
+
+  .search-box input {
+    width: 160px;
+  }
+
+  /* HERO */
+  .heading {
+    font-size: 40px;
+    line-height: 55px;
+  }
+
+  .follow {
+    font-size: 15px;
+    line-height: 26px;
+  }
+
+  .main img {
+    width: 90%;
+  }
+
+  .btn {
+    padding: 10px 24px;
+    font-size: 15px;
+  }
+
+  /* PRODUCTS */
+  .product-grid {
+    grid-template-columns: 1fr;
+    padding: 60px 25px;
+  }
+
+  .card-image {
+    height: 380px;
+  }
+}
+
+
+/* =========================
+   SMALL MOBILE (≤ 480px)
+========================= */
+@media (max-width: 480px) {
+
+  .logo {
+    font-size: 16px;
+  }
+
+  .heading {
+    font-size: 32px;
+    line-height: 45px;
+  }
+
+  .content {
+    padding: 25px;
+  }
+
+  .section-title {
+    font-size: 15px;
+    margin: 60px 0 30px;
+  }
+}
